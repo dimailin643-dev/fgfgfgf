@@ -1,0 +1,144 @@
+<!DOCTYPE html> 
+<html lang="ru"> 
+<head>
+  <meta charset="UTF-8"> 
+  <title>Калькулятор веса</title> 
+  <link href="style.css" rel="stylesheet"> 
+</head>
+
+<body> 
+
+  <h1>Калькулятор ИМТ</h1> 
+  <h3>Следи за своим весом!</h3> 
+
+  <div class="calculator"> 
+
+    <label for="weight">Вес (кг):</label> 
+    <input type="number" class="weight" id="weight" placeholder="Введите ваш вес"> 
+
+    <br> 
+
+    <label for="height">Рост (см):</label> 
+    <input type="number" class="height" id="height" placeholder="Введите ваш рост"> 
+
+    <br> 
+
+    <button onclick="calculate()">Вычислить</button> 
+
+    <div class="bmi"></div> 
+    <div class="category"></div> 
+
+  </div> 
+
+<div style="text-align: center;">
+  <h3 style="color: #e00e20; margin-bottom: 15px;">Формула расчёта ИМТ</h3>
+  <div style="font-size: 24px; font-weight: bold; font-family: monospace; background: #f5f5f5; padding: 20px; display: inline-block; border-radius: 10px;">
+    ИМТ = Вес (кг) ÷ Рост² (м²)
+  </div>
+  </div>
+
+  <script src="script.js"></script> 
+</body>
+<div style="text-align: center; width: 100%;">
+  <h3 style="text-align: center;">Международная классификация дефицита массы тела и ожирения</h3>
+  <table style="margin: 0 auto; border-collapse: collapse; width: 600px; text-align: left;">
+    <thead>
+      <tr>
+        <th style="border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2;">Категория</th>
+        <th style="border: 1px solid #ddd; padding: 12px; background-color: #f2f2f2;">Индекс массы тела (кг/м²)</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Дефицит массы</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">< 18,50</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Выраженный дефицит массы</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">< 16,00</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Недостаточная масса тела</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">16,00 – 18,49</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Норма</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">18,50 – 24,99</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Избыточный вес</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">≥ 25,00</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Предожирение</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">25,00 – 29,99</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Ожирение</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">≥ 30,00</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Ожирение первой степени</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">30,00 – 34,99</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Ожирение второй степени</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">35,00 – 39,99</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid #ddd; padding: 10px;">Ожирение третьей степени</td>
+        <td style="border: 1px solid #ddd; padding: 10px;">≥ 40,00</td>
+      </tr>
+      <table style="margin-bottom: 30px;">
+</table>
+    </tbody>
+  </table>
+</div>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <h3 style="color: #e00e20; margin-bottom: 15px;">Возможные риски заболеваний при высоком и низком ИМТ</h3>
+  <thead>
+    <tr>
+      <th style="background-color: #f2f2f2;">Система организма</th>
+      <th style="background-color: #f2f2f2;">Высокий ИМТ (ожирение)</th>
+      <th style="background-color: #f2f2f2;">Низкий ИМТ (дефицит массы тела)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Сердечно-сосудистая</strong></td><td>Гипертензия, ИБС, инфаркт, инсульт</td><td>Гипотония, аритмии, сердечная недостаточность</td></tr>
+    <tr><td><strong>Эндокринная</strong></td><td>Сахарный диабет 2 типа, СПКЯ, гипогонадизм</td><td>Аменорея, бесплодие, остеопороз</td></tr>
+    <tr><td><strong>Опорно-двигательная</strong></td><td>Остеоартроз, боли в спине</td><td>Саркопения, остеопороз, переломы</td></tr>
+    <tr><td><strong>Дыхательная</strong></td><td>Апноэ сна, одышка</td><td>Слабость дыхательных мышц, пневмонии</td></tr>
+    <tr><td><strong>Пищеварительная</strong></td><td>Жировой гепатоз, желчнокаменная, ГЭРБ</td><td>Гастроптоз, дискинезия желчевыводящих путей</td></tr>
+    <tr><td><strong>Онкология</strong></td><td>Рак эндометрия, молочной железы, толстой кишки</td><td>Снижение переносимости терапии</td></tr>
+    <tr><td><strong>Психическое здоровье</strong></td><td>Депрессия, тревога</td><td>Апатия, анорексия, когнитивные нарушения</td></tr>
+    <tr><td><strong>Иммунитет</strong></td><td>Хроническое воспаление</td><td>Иммунодефицит, кахексия</td></tr>
+</div>
+</tbody>
+</table>
+
+
+
+<div style="text-align: center; margin-top: 30px; font-family: Arial, sans-serif;">
+  <p style="font-size: 16px; color: #111111; margin-bottom: 10px;">
+    Для получения компетентной информации о правильном питании рекомендуем обратиться к проверенному источнику:
+  </p>
+  <a href="https://vk.com/away.php?to=https%3A%2F%2Fxn----8sbehgcimb3cfabqj3b.xn--p1ai%2F%3Fysclid%3Dmnbyyg6t50634221298&utf=1"
+     style="
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 16px;
+      color: #fff;
+      background-color: #007bff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    "
+     target="_blank"
+     title="Перейти на сайт о здоровом питании">
+    Проект Роспотребнадзора "Здоровое питание"
+  </a>
+</div>
+</html>

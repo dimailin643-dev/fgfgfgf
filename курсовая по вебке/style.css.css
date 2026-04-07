@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url('картинка\ 2.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+    
+h1 {
+    color: #e00e20;
+}
+    
+h3 {
+    color: #e00e20;
+}
+
+.calculator {
+    background-color: rgba(159, 170, 214, 0.9); 
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    display: inline-block;
+}
+    
+label, input, button {
+    display: table-cell;
+    margin: 10px 0;
+}
+    
+button {
+    background-color: #5e5461;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+    
+button:hover {
+    background-color: #6e806f;
+}
